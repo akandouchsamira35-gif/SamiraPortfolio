@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header" id="header">
+        <nav class="nav">
+            <div class="logo">Portfolio</div>
+            <ul class="nav-links">
+                <li><a href="#header">Accueil</a></li>
+                <li><a href="#about">À propos</a></li>
+                <li><a href="#projects">Projets</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <section class="hero">
+            <h1>Bonjour, je suis <span>Ui designer </span></h1>
+            <p>Création de sites modernes et responsives</p>
+            <button onclick="scrollToSection('about')">Découvrir</button>
+        </section>
+    </header>
+
+    <section id="about" class="section">
+        <h2>À propos</h2>
+        <p>Passionné par conception des interfaces , je crée des expériences utilisateur exceptionnelles</p><br><br><br>
+        <div class="skills">
+            <div class="skill">figma <span>90%</span></div>
+            <div class="skill">photoshop <span>85%</span></div>
+            <div class="skill">illustrator <span>80%</span></div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <h2>Mes Projets</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <h3>Site E-commerce</h3>
+                <p>Plateforme complète responsive</p>
+            </div>
+            <div class="project-card">
+                <h3>Dashboard Admin</h3>
+                <p>Interface d'administration moderne</p>
+            </div>
+            <div class="project-card">
+                <h3>Portfolio Personnel</h3>
+                <p>Ce site que vous consultez !</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <h2>Contact</h2>
+        <form id="contactForm">
+            <input type="text" placeholder="Votre nom" required>
+            <input type="email" placeholder="Votre email" required>
+            <textarea placeholder="Votre message" required></textarea>
+            <button type="submit">Envoyer</button>
+        </form>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
